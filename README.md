@@ -1,5 +1,5 @@
-# Firebase Studio
+# FetalMed Solutions
 
-This is a NextJS starter in Firebase Studio.
+This is a Next.js application for FetalMed Solutions, a fetal medicine hospital. It provides information about services, doctors, and includes an AI-powered aneuploidy risk prediction tool.
 
-To get started, take a look at src/app/page.tsx.
+This project is built with Next.js, TypeScript, Tailwind CSS, and uses Genkit for AI features.

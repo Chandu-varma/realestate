@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A comforting image of a pregnant woman's belly.",
+      "imageUrl": "https://picsum.photos/seed/hero1/1920/1080",
+      "imageHint": "pregnant belly"
+    },
+    {
+      "id": "about-hospital",
+      "description": "A modern and clean hospital interior.",
+      "imageUrl": "https://picsum.photos/seed/abouthospital/1200/800",
+      "imageHint": "hospital interior"
+    },
+    {
+      "id": "doctor-1",
+      "description": "Portrait of Dr. Evelyn Reed.",
+      "imageUrl": "https://picsum.photos/seed/doc1/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "doctor-2",
+      "description": "Portrait of Dr. Benjamin Carter.",
+      "imageUrl": "https://picsum.photos/seed/doc2/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "doctor-3",
+      "description": "Portrait of Dr. Olivia Chen.",
+      "imageUrl": "https://picsum.photos/seed/doc3/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "service-pelvic-scan",
+      "description": "Illustration of a pelvic scan.",
+      "imageUrl": "https://picsum.photos/seed/pelvic/600/400",
+      "imageHint": "ultrasound scan"
+    },
+    {
+      "id": "service-follicular-study",
+      "description": "Illustration of a follicular study.",
+      "imageUrl": "https://picsum.photos/seed/follicular/600/400",
+      "imageHint": "ovary follicles"
+    },
+    {
+      "id": "service-viability-scan",
+      "description": "Illustration of an early pregnancy scan.",
+      "imageUrl": "https://picsum.photos/seed/viability/600/400",
+      "imageHint": "early pregnancy"
+    },
+    {
+      "id": "service-nt-scan",
+      "description": "Illustration of an NT scan.",
+      "imageUrl": "https://picsum.photos/seed/ntscan/600/400",
+      "imageHint": "fetus ultrasound"
+    },
+    {
+      "id": "service-tiffa-scan",
+      "description": "Detailed fetal anomaly scan.",
+      "imageUrl": "https://picsum.photos/seed/tiffa/600/400",
+      "imageHint": "fetus anatomy"
+    },
+    {
+      "id": "service-fetal-echocardiography",
+      "description": "Illustration of a fetal heart scan.",
+      "imageUrl": "https://picsum.photos/seed/fetaleco/600/400",
+      "imageHint": "fetal heart"
+    },
+    {
+      "id": "service-growth-scan",
+      "description": "Illustration of fetal growth measurement.",
+      "imageUrl": "https://picsum.photos/seed/growth/600/400",
+      "imageHint": "fetus measurement"
+    },
+    {
+      "id": "service-fetal-dopplers",
+      "description": "Illustration of blood flow in fetal dopplers.",
+      "imageUrl": "https://picsum.photos/seed/dopplers/600/400",
+      "imageHint": "blood flow"
+    },
+    {
+      "id": "service-genetic-counseling",
+      "description": "A counselor speaking with a couple.",
+      "imageUrl": "https://picsum.photos/seed/genetic/600/400",
+      "imageHint": "family counseling"
+    },
+    {
+      "id": "service-screening-tests",
+      "description": "Laboratory equipment for screening tests.",
+      "imageUrl": "https://picsum.photos/seed/screening/600/400",
+      "imageHint": "lab test"
+    },
+    {
+      "id": "service-invasive-testing",
+      "description": "Medical professional performing a procedure.",
+      "imageUrl": "https://picsum.photos/seed/invasive/600/400",
+      "imageHint": "medical procedure"
+    }
+  ]
 }
