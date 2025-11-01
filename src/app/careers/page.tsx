@@ -21,6 +21,12 @@ const careerFormSchema = z.object({
 
 type CareerFormInputs = z.infer<typeof careerFormSchema>;
 
+const openPositions = [
+    { title: "Sales Executive – Guntur", description: "Dynamic and target-driven sales professional to manage client relationships and sales in Guntur." },
+    { title: "Site Engineer – Amaravati Project", description: "Experienced civil engineer to oversee construction and ensure quality standards for our new Amaravati project." },
+    { title: "Marketing Manager – Remote", description: "Creative marketing strategist to lead our digital and offline marketing campaigns." },
+];
+
 export default function CareersPage() {
   const { toast } = useToast();
   const {
@@ -33,8 +39,6 @@ export default function CareersPage() {
   });
 
   const onSubmit: SubmitHandler<CareerFormInputs> = (data) => {
-    // This is where you would handle the form submission, e.g., send to an API.
-    // For now, we'll just log it and show a toast.
     console.log(data);
     toast({
       title: 'Application Submitted!',
@@ -50,43 +54,58 @@ export default function CareersPage() {
         subtitle="We're looking for passionate individuals to help us build the future of real estate."
       />
       <div className="container mx-auto px-4 py-16 lg:py-24">
-        <Card className="max-w-2xl mx-auto">
-           <CardHeader>
-              <CardTitle>Apply Now</CardTitle>
-              <CardDescription>Fill out the form below to apply for a position.</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="space-y-2">
-                    <Label htmlFor="name">Full Name</Label>
-                    <Input id="name" {...register('name')} />
-                    {errors.name && <p className="text-sm text-destructive">{errors.name.message}</p>}
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="email">Email Address</Label>
-                    <Input id="email" type="email" {...register('email')} />
-                    {errors.email && <p className="text-sm text-destructive">{errors.email.message}</p>}
-                  </div>
+        <div className="grid lg:grid-cols-2 gap-16 items-start">
+            <div>
+                <h2 className="text-3xl font-bold mb-6">Open Positions</h2>
+                <div className="space-y-6">
+                    {openPositions.map(position => (
+                        <Card key={position.title}>
+                            <CardHeader>
+                                <CardTitle>{position.title}</CardTitle>
+                                <CardDescription>{position.description}</CardDescription>
+                            </CardHeader>
+                        </Card>
+                    ))}
                 </div>
-                <div className="space-y-2">
-                  <Label htmlFor="phone">Phone Number</Label>
-                  <Input id="phone" type="tel" {...register('phone')} />
-                  {errors.phone && <p className="text-sm text-destructive">{errors.phone.message}</p>}
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="resume">Resume/CV</Label>
-                  <Input id="resume" type="file" {...register('resume')} className="pt-2"/>
-                  {errors.resume && <p className="text-sm text-destructive">{errors.resume.message?.toString()}</p>}
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="message">Message (Optional)</Label>
-                  <Textarea id="message" {...register('message')} />
-                </div>
-                <Button type="submit" className="w-full">Submit Application</Button>
-              </form>
-            </CardContent>
-        </Card>
+            </div>
+            <Card className="sticky top-24">
+               <CardHeader>
+                  <CardTitle>Apply Now</CardTitle>
+                  <CardDescription>Fill out the form below to apply for a position.</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      <div className="space-y-2">
+                        <Label htmlFor="name">Full Name</Label>
+                        <Input id="name" {...register('name')} />
+                        {errors.name && <p className="text-sm text-destructive">{errors.name.message}</p>}
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="email">Email Address</Label>
+                        <Input id="email" type="email" {...register('email')} />
+                        {errors.email && <p className="text-sm text-destructive">{errors.email.message}</p>}
+                      </div>
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="phone">Phone Number</Label>
+                      <Input id="phone" type="tel" {...register('phone')} />
+                      {errors.phone && <p className="text-sm text-destructive">{errors.phone.message}</p>}
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="resume">Resume/CV</Label>
+                      <Input id="resume" type="file" {...register('resume')} className="pt-2"/>
+                      {errors.resume && <p className="text-sm text-destructive">{errors.resume.message?.toString()}</p>}
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="message">Message (Optional)</Label>
+                      <Textarea id="message" {...register('message')} />
+                    </div>
+                    <Button type="submit" className="w-full">Submit Application</Button>
+                  </form>
+                </CardContent>
+            </Card>
+        </div>
       </div>
     </div>
   );

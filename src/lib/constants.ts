@@ -1,112 +1,131 @@
-import { Building, Home, LandPlot, Map, FileDown } from "lucide-react";
-import type { NavLink, Project, PlotType } from "./types";
+import { Building, Home, LandPlot, Map, FileDown, GanttChartSquare, Crown, Rocket, Landmark } from "lucide-react";
+import type { NavLink, Project, PlotType, TimelineEvent } from "./types";
 
 export const NAV_LINKS: NavLink[] = [
   { href: "/", label: "Home" },
-  { href: "/projects", label: "Current Projects" },
-  { href: "/upcoming-projects", label: "Upcoming Projects" },
+  { href: "/about", label: "About Us" },
+  { href: "/current-projects", label: "Current Projects" },
+  { href: "/past-projects", label: "Past Projects" },
+  { href: "/future-projects", label: "Future Projects" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/careers", label: "Careers" },
   { href: "/contact", label: "Contact Us" },
 ];
 
-export const PROJECTS: Project[] = [
+export const CURRENT_PROJECTS: Project[] = [
   {
-    slug: "skyview-township",
-    name: "SkyView Township",
-    location: "Guntur",
-    approval: "CRDA Approved",
+    slug: "skyview-green-township",
+    name: "SkyView Green Township",
+    location: "Near Amaravati-Guntur Highway",
+    approval: "CRDA/GNT/2025/112",
     banner: "project-skyview-banner",
-    siteMap: "map-project1-sitemap",
-    locationMap: "map-project1-location",
-    album: ["project-skyview-1", "project-skyview-2", "project-skyview-3"],
-    brochureUrl: "/assets/brochures/project1.pdf",
+    siteMap: "map-skyview-sitemap",
+    locationMap: "map-skyview-location",
+    album: [
+      "project-skyview-1", "project-skyview-2", "project-skyview-3", "project-skyview-4",
+      "project-skyview-5", "project-skyview-6", "project-skyview-7", "project-skyview-8",
+      "project-skyview-9", "project-skyview-10"
+    ],
+    brochureUrl: "/assets/brochures/skyview-green-township.pdf",
     status: "current",
-    description: "A premium gated community with state-of-the-art amenities and lush green spaces. Perfect for building your dream home.",
+    description: "A premium gated community with state-of-the-art amenities, located just 15 minutes from Guntur city center. Perfect for building your dream home.",
     details: {
-      totalArea: "50 Acres",
-      plotSizes: "150, 200, 240 Sq. Yds.",
-      amenities: ["Clubhouse", "Swimming Pool", "Gym", "Children's Park", "24/7 Security"],
-    }
-  },
-  {
-    slug: "green-valley-plots",
-    name: "Green Valley Plots",
-    location: "Vijayawada",
-    approval: "CRDA Approved",
-    banner: "project-greenvalley-banner",
-    siteMap: "map-project2-sitemap",
-    locationMap: "map-project2-location",
-    album: ["project-greenvalley-1", "project-greenvalley-2"],
-    brochureUrl: "/assets/brochures/project2.pdf",
-    status: "current",
-    description: "Nestled in nature, Green Valley offers serene living with excellent connectivity to the city.",
-     details: {
-      totalArea: "35 Acres",
-      plotSizes: "166, 200 Sq. Yds.",
-      amenities: ["Landscaped Gardens", "Jogging Track", "Avenue Plantation", "Gated Community"],
-    }
-  },
-  {
-    slug: "lakefront-villas",
-    name: "Lakefront Villas",
-    location: "Amaravati",
-    approval: "Under Development",
-    banner: "project-lakefront-banner",
-    siteMap: "map-project3-sitemap",
-    locationMap: "map-project3-location",
-    album: ["project-lakefront-1", "project-lakefront-2"],
-    brochureUrl: "/assets/brochures/project3.pdf",
-    status: "upcoming",
-    description: "Experience luxury living with breathtaking lake views. These exclusive villas offer a perfect blend of modern architecture and natural beauty.",
-     details: {
-      totalArea: "20 Acres",
-      plotSizes: "4BHK & 5BHK Villas",
-      amenities: ["Private Lake Access", "Infinity Pool", "Smart Home Features", "Exclusive Clubhouse"],
-    }
-  },
-  {
-    slug: "riverside-layouts",
-    name: "Riverside Layouts",
-    location: "Rajahmundry",
-    approval: "Planning Stage",
-    banner: "project-riverside-banner",
-    siteMap: "map-project4-sitemap",
-    locationMap: "map-project4-location",
-    album: ["project-riverside-1"],
-    brochureUrl: "/assets/brochures/project4.pdf",
-    status: "upcoming",
-    description: "A promising new layout development along the scenic riverfront, offering a peaceful and picturesque living environment.",
-    details: {
-      totalArea: "40 Acres",
-      plotSizes: "Varying sizes",
-      amenities: ["Riverfront Park", "Cycling Tracks", "Community Hall"],
+      plotSizes: "150 to 400 sq. yards",
+      amenities: [
+        { name: "Temple", icon: Landmark },
+        { name: "Swimming Pool", icon: Home },
+        { name: "Children’s Play Area", icon: Home },
+        { name: "Landscaped Gardens", icon: Home },
+        { name: "40ft and 60ft BT Roads", icon: Home },
+        { name: "Underground Electricity", icon: Home },
+        { name: "24x7 Water Facility", icon: Home },
+        { name: "Avenue Plantation", icon: Home },
+        { name: "Compound Wall & Gate Arch", icon: Home },
+        { name: "Yoga Garden", icon: Home },
+      ],
+      investment: [
+        "Located close to Guntur–Amaravati Highway (NH16)",
+        "Upcoming IT Hub & Ring Road Project (5 km away)",
+        "40–60% expected site value appreciation in the next 3 years",
+        "Close to schools, hospitals, and malls",
+        "High rental demand and long-term investment stability",
+      ]
     }
   }
 ];
 
-export const PLOT_TYPES: PlotType[] = [
+export const PAST_PROJECTS = [
   {
-    slug: "open-plots",
-    title: "Open Plots",
-    description: "CRDA & DTCP approved plots, ideal for investment or building your custom home.",
-    icon: LandPlot,
-    image: "type-open-plots",
-    imageHint: "empty land plot"
+    name: "LakeView Residency",
+    completedYear: 2020,
+    status: "100% Sold Out",
+    appreciation: 45,
+    beforeImage: "past-project-1-before",
+    afterImage: "past-project-1-after",
+    testimonial: "Investing in LakeView Residency was the best decision. The value has doubled in just a few years!",
+    client: "S. Rao"
   },
   {
-    slug: "layouts",
-    title: "Gated Community Layouts",
-    description: "Secure, well-planned layouts with complete infrastructure and amenities.",
-    icon: Map,
-    image: "type-layouts",
-    imageHint: "residential layout"
+    name: "SunCity Villas",
+    completedYear: 2021,
+    status: "Avg 45% value increase",
+    appreciation: 60,
+    beforeImage: "past-project-2-before",
+    afterImage: "past-project-2-after",
+    testimonial: "The quality and location of SunCity Villas are unmatched. SkyView delivered on all promises.",
+    client: "P. Sharma"
   },
   {
-    slug: "apartments",
-    title: "Apartments",
-    description: "Modern, high-rise apartments in prime urban locations. (Coming Soon)",
-    icon: Building,
-    image: "type-apartments",
-    imageHint: "apartment building"
+    name: "Elite Meadows",
+    completedYear: 2023,
+    status: "Fully Occupied",
+    appreciation: 35,
+    beforeImage: "past-project-3-before",
+    afterImage: "past-project-3-after",
+    testimonial: "Transparent process and excellent customer service. We are happy homeowners at Elite Meadows.",
+    client: "A. Khan"
+  }
+];
+
+export const FUTURE_PROJECTS = [
+  {
+    name: "Amaravati Heights",
+    type: "Luxury Villas",
+    launch: "Launching 2026",
+    banner: "future-project-1",
+    advantages: [
+      "Near Guntur Ring Road Expansion Zone",
+      "Proximity to new IT park & metro station",
+      "Estimated 50% appreciation in 4 years",
+    ]
   },
+  {
+    name: "Riverfront Enclave",
+    type: "Plots near Krishna River",
+    launch: "Coming Soon",
+    banner: "future-project-2",
+    advantages: [
+      "Scenic river views",
+      "Eco-friendly development",
+      "High potential for tourism-related growth"
+    ]
+  },
+  {
+    name: "Skyline Residency",
+    type: "Smart Apartments",
+    launch: "Coming Soon",
+    banner: "future-project-3",
+    advantages: [
+      "Located in the heart of Guntur",
+      "Integrated smart home technology",
+      "Premium amenities and services"
+    ]
+  }
+];
+
+export const TIMELINE_EVENTS: TimelineEvent[] = [
+  { year: 2015, event: "Founded in Guntur", icon: GanttChartSquare },
+  { year: 2017, event: "5 Projects Completed", icon: Building },
+  { year: 2020, event: "Crossed 1000+ Plot Sales", icon: Crown },
+  { year: 2024, event: "Expanded to Vijayawada Suburbs", icon: Rocket },
 ];

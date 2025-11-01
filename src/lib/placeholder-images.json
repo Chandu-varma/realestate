@@ -1,148 +1,195 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-banner",
-      "description": "A beautiful modern house exterior.",
-      "imageUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3VzZXxlbnwwfHx8fDE3NjE5NDU1ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "modern house"
+      "id": "hero-banner-guntur",
+      "description": "Scenic aerial view of Guntur city.",
+      "imageUrl": "https://images.unsplash.com/photo-1628159338328-fd5b84334f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndW50dXJ8ZW58MHx8fHwxNzM3NDkxMjgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Guntur city aerial"
+    },
+    {
+      "id": "founder-ramesh",
+      "description": "Mr. Ramesh Atti – Managing Director",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBtYW58ZW58MHx8fHwxNjE2NDkxMDQ1fDA&ixlib=rb-4.0.3&q=80&w=400",
+      "imageHint": "Indian man portrait"
+    },
+    {
+      "id": "founder-kavya",
+      "description": "Ms. Kavya Reddy – CEO & Real Estate Strategist",
+      "imageUrl": "https://images.unsplash.com/photo-1604003362438-569a41c5d996?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjB3b21hbnxlbnwwfHx8fDE2MTY0OTEwNzV8MA&ixlib=rb-4.0.3&q=80&w=400",
+      "imageHint": "Indian woman portrait"
     },
     {
       "id": "project-skyview-banner",
-      "description": "Banner image for SkyView Township.",
-      "imageUrl": "https://images.unsplash.com/photo-1760178531157-ba3505e2a756?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXNpZGVudGlhbCUyMGNvbW11bml0eXxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "residential community"
+      "description": "Banner image for SkyView Green Township.",
+      "imageUrl": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXNpZGVudGlhbCUyMGdhdGVkJTIwY29tbXVuaXR5fGVufDB8fHx8MTczNzQ5MTQyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "residential gated community"
     },
     {
-      "id": "project-skyview-1",
-      "description": "Image of SkyView Township.",
-      "imageUrl": "https://images.unsplash.com/photo-1565402170291-8491f14678db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdWJ1cmJhbiUyMG5laWdoYm9yaG9vZHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "suburban neighborhood"
-    },
-    {
-      "id": "project-skyview-2",
-      "description": "Another image of SkyView Township.",
-      "imageUrl": "https://images.unsplash.com/photo-1587392568439-5d647cbaf6ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBob21lc3xlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "modern homes"
-    },
-    {
-      "id": "project-skyview-3",
-      "description": "Lush greenery in SkyView Township.",
-      "imageUrl": "https://images.unsplash.com/photo-1610817782939-53c9e76f98db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmVlbiUyMG5laWdoYm9yaG9vZHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "green neighborhood"
-    },
-    {
-      "id": "project-greenvalley-banner",
-      "description": "Banner image for Green Valley Plots.",
-      "imageUrl": "https://images.unsplash.com/photo-1617634667039-8e4cb277ab46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmVlbiUyMHZhbGxleXxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "green valley"
-    },
-    {
-      "id": "project-greenvalley-1",
-      "description": "Image of Green Valley Plots.",
-      "imageUrl": "https://images.unsplash.com/photo-1461175827210-5ceac3e39dd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYW5kJTIwcGxvdHxlbnwwfHx8fDE3NjE5MDkxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "land plot"
-    },
-    {
-      "id": "project-greenvalley-2",
-      "description": "Scenic view from Green Valley Plots.",
-      "imageUrl": "https://images.unsplash.com/photo-1589807867840-aca1258de008?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2VuaWMlMjB2aWV3fGVufDB8fHx8MTc2MjAwOTM5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "scenic view"
-    },
-    {
-      "id": "project-lakefront-banner",
-      "description": "Banner for Lakefront Villas.",
-      "imageUrl": "https://images.unsplash.com/photo-1728486887514-9e2f693902d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWtlZnJvbnQlMjB2aWxsYXxlbnwwfHx8fDE3NjIwMDkzOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "lakefront villa"
-    },
-    {
-      "id": "project-lakefront-1",
-      "description": "A villa by the lake.",
-      "imageUrl": "https://images.unsplash.com/photo-1556630279-0ecfac70eaf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3NjE5NjM1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "luxury villa"
-    },
-    {
-      "id": "project-lakefront-2",
-      "description": "View from a Lakefront Villa.",
-      "imageUrl": "https://images.unsplash.com/photo-1604014345827-9ca886068608?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsYWtlJTIwdmlld3xlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "lake view"
-    },
-    {
-      "id": "project-riverside-banner",
-      "description": "Banner for Riverside Layouts.",
-      "imageUrl": "https://images.unsplash.com/photo-1745074686253-5a96bdc1e2ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyaXZlciUyMHNpZGV8ZW58MHx8fHwxNzYyMDA5MzkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "river side"
-    },
-    {
-      "id": "project-riverside-1",
-      "description": "A plot in Riverside Layouts.",
-      "imageUrl": "https://images.unsplash.com/photo-1694239887201-6a8c2aa90674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyaXZlciUyMHBsb3R8ZW58MHx8fHwxNzYyMDA5MzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "river plot"
-    },
-    {
-      "id": "type-open-plots",
-      "description": "Image for open plots.",
-      "imageUrl": "https://images.unsplash.com/photo-1599809563132-4b678fb6f611?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMGxhbmR8ZW58MHx8fHwxNzYxOTM0NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "empty land"
-    },
-    {
-      "id": "type-layouts",
-      "description": "Image for layouts.",
-      "imageUrl": "https://images.unsplash.com/photo-1758448511322-8bfc73daf606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXNpZGVudGlhbCUyMGxheW91dHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "residential layout"
-    },
-    {
-      "id": "type-apartments",
-      "description": "Image for apartments.",
-      "imageUrl": "https://images.unsplash.com/photo-1565953522043-baea26b83b7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXBhcnRtZW50JTIwYnVpbGRpbmd8ZW58MHx8fHwxNzYxOTc3OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "apartment building"
-    },
-    {
-      "id": "map-project1-sitemap",
-      "description": "Sitemap for a project.",
+      "id": "map-skyview-sitemap",
+      "description": "Sitemap for SkyView Green Township.",
       "imageUrl": "https://images.unsplash.com/photo-1586449480584-34302e933441?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaXRlJTIwbWFwfGVufDB8fHx8MTc2MjAwOTM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "site map"
     },
     {
-      "id": "map-project1-location",
-      "description": "Location map for a project.",
+      "id": "map-skyview-location",
+      "description": "Location map for SkyView Green Township.",
       "imageUrl": "https://images.unsplash.com/photo-1619468129361-605ebea04b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "location map"
     },
     {
-      "id": "map-project2-sitemap",
-      "description": "Sitemap for a project.",
-      "imageUrl": "https://images.unsplash.com/photo-1759234916949-162e88b577ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaXRlJTIwbWFwfGVufDB8fHx8MTc2MjAwOTM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "site map"
+      "id": "project-skyview-1",
+      "imageUrl": "https://images.unsplash.com/photo-1761479556356-50ee793f893f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyb2FkJTIwZGV2ZWxvcG1lbnR8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "road development"
     },
     {
-      "id": "map-project2-location",
-      "description": "Location map for a project.",
-      "imageUrl": "https://images.unsplash.com/photo-1736117703382-8ed6a338c3b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "location map"
+      "id": "project-skyview-2",
+      "imageUrl": "https://images.unsplash.com/photo-1509266272358-7701da638078?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbG90JTIwbWFya2luZ3xlbnwwfHx8fDE3NjIwMTYyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plot marking"
     },
     {
-      "id": "map-project3-sitemap",
-      "description": "Sitemap for a project.",
-      "imageUrl": "https://images.unsplash.com/photo-1586449480523-8db040d36c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaXRlJTIwbWFwfGVufDB8fHx8MTc2MjAwOTM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "site map"
+      "id": "project-skyview-3",
+      "imageUrl": "https://images.unsplash.com/photo-1536147116438-62679a5e01f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmVlbmVyeXxlbnwwfHx8fDE3NjIwMTYyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "greenery"
     },
     {
-      "id": "map-project3-location",
-      "description": "Location map for a project.",
-      "imageUrl": "https://images.unsplash.com/photo-1604357209793-fca5dca89f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "location map"
+      "id": "project-skyview-4",
+      "imageUrl": "https://images.unsplash.com/photo-1660481414627-42110f09b59a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbWVuaXR5JTIwY2x1YmhvdXNlfGVufDB8fHx8MTc2MjAxNjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "amenity clubhouse"
     },
     {
-      "id": "map-project4-sitemap",
-      "description": "Sitemap for a project.",
-      "imageUrl": "https://images.unsplash.com/photo-1603463251925-6ca87bc2f540?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2l0ZSUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "site map"
+      "id": "project-skyview-5",
+      "imageUrl": "https://images.unsplash.com/photo-1643986702559-a13287546f76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGlsZHJlbnMlMjBwYXJrfGVufDB8fHx8MTc2MjAxNjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "childrens park"
     },
     {
-      "id": "map-project4-location",
-      "description": "Location map for a project.",
-      "imageUrl": "https://images.unsplash.com/photo-1736117703382-8ed6a338c3b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "location map"
+      "id": "project-skyview-6",
+      "imageUrl": "https://images.unsplash.com/photo-1579114213255-d8d82bfff681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdHJlZXQlMjBsaWdodHxlbnwwfHx8fDE3NjE5NzA2MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street light"
+    },
+    {
+      "id": "project-skyview-7",
+      "imageUrl": "https://images.unsplash.com/photo-1690134516464-848a459dc133?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbnRyYW5jZSUyMGFyY2h8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "entrance arch"
+    },
+    {
+      "id": "project-skyview-8",
+      "imageUrl": "https://images.unsplash.com/photo-1568971267198-2fd5fedeb39b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhZXJpYWwlMjB2aWV3fGVufDB8fHx8MTc2MTkwMjk2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aerial view"
+    },
+    {
+      "id": "project-skyview-9",
+      "imageUrl": "https://images.unsplash.com/photo-1541941392960-652036ca567e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YXRlciUyMHRhbmt8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water tank"
+    },
+    {
+      "id": "project-skyview-10",
+      "imageUrl": "https://images.unsplash.com/photo-1591285713698-598d587de63e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzd2ltbWluZyUyMHBvb2x8ZW58MHx8fHwxNzYxOTE5ODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "swimming pool"
+    },
+    {
+      "id": "past-project-1-before",
+      "imageUrl": "https://images.unsplash.com/photo-1586777144620-4869a8bc0f84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMHBsb3R8ZW58MHx8fHwxNzYyMDE2MjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "empty plot"
+    },
+    {
+      "id": "past-project-1-after",
+      "imageUrl": "https://images.unsplash.com/photo-1559430647-5d7e96ea2bfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXZlbG9wZWQlMjBob3VzZXN8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "developed houses"
+    },
+    {
+      "id": "past-project-2-before",
+      "imageUrl": "https://images.unsplash.com/photo-1603446750917-ccfd69742be3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYXJyZW4lMjBsYW5kfGVufDB8fHx8MTc2MjAxNjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barren land"
+    },
+    {
+      "id": "past-project-2-after",
+      "imageUrl": "https://images.unsplash.com/photo-1651108066239-805355acf32b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjB2aWxsYXN8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villas"
+    },
+    {
+      "id": "past-project-3-before",
+      "imageUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb25zdHJ1Y3Rpb24lMjBzaXRlfGVufDB8fHx8MTc2MjAxMTI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction site"
+    },
+    {
+      "id": "past-project-3-after",
+      "imageUrl": "https://images.unsplash.com/photo-1744428951149-ba0a6f32fde0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBuZWlnaGJvcmhvb2R8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern neighborhood"
+    },
+    {
+      "id": "future-project-1",
+      "imageUrl": "https://images.unsplash.com/photo-1591474200742-8e512e6f98f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3NjE5NjM1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villa"
+    },
+    {
+      "id": "future-project-2",
+      "imageUrl": "https://images.unsplash.com/photo-1567475360083-31f83e5e9b0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaXZlciUyMHBsb3RzfGVufDB8fHx8MTc2MjAxNjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "river plots"
+    },
+    {
+      "id": "future-project-3",
+      "imageUrl": "https://images.unsplash.com/photo-1592142879267-5c676d07a54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWFydCUyMGFwYXJ0bWVudHxlbnwwfHx8fDE3NjIwMTYyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart apartment"
+    },
+    {
+      "id": "gallery-1",
+      "imageUrl": "https://images.unsplash.com/photo-1679181692077-6221cb87ba59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhZXJpYWwlMjBzaG90fGVufDB8fHx8MTc2MjAxNjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aerial shot"
+    },
+    {
+      "id": "gallery-2",
+      "imageUrl": "https://images.unsplash.com/photo-1666717582828-c4216e1f5ec3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aWRlJTIwcm9hZHN8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wide roads"
+    },
+    {
+      "id": "gallery-3",
+      "imageUrl": "https://images.unsplash.com/photo-1761455953355-17f5ed64d547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxncmVlbmVyeSUyMHBsYW50YXRpb258ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "greenery plantation"
+    },
+    {
+      "id": "gallery-4",
+      "imageUrl": "https://images.unsplash.com/photo-1760331284095-e83ff7383fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21tdW5pdHklMjBhbWVuaXRpZXN8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community amenities"
+    },
+    {
+      "id": "gallery-5",
+      "imageUrl": "https://images.unsplash.com/photo-1581952976147-5a2d15560349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXBweSUyMGZhbWlseXxlbnwwfHx8fDE3NjE5MjMzOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy family"
+    },
+    {
+      "id": "gallery-6",
+      "imageUrl": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlsZHJlbiUyMHBsYXlpbmd8ZW58MHx8fHwxNzYyMDA5NjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children playing"
+    },
+    {
+      "id": "gallery-7",
+      "imageUrl": "https://images.unsplash.com/photo-1759074037377-45f615988c75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbnRyYW5jZSUyMGdhdGV8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "entrance gate"
+    },
+    {
+      "id": "gallery-8",
+      "imageUrl": "https://images.unsplash.com/photo-1712303401743-193def3e5ab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbG90JTIwbWFya2luZ3N8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plot markings"
+    },
+    {
+      "id": "gallery-9",
+      "imageUrl": "https://images.unsplash.com/photo-1552622594-9a37efeec618?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzZWN1cml0eSUyMHN0YWZmfGVufDB8fHx8MTc2MjAxNjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "security staff"
+    },
+    {
+      "id": "gallery-10",
+      "imageUrl": "https://images.unsplash.com/photo-1679490011241-154a834fb637?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbHViaG91c2UlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjIwMTYyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clubhouse interior"
+    },
+    {
+      "id": "gallery-11",
+      "imageUrl": "https://images.unsplash.com/photo-1566230555350-59683b1d16e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzd2ltbWluZyUyMHBvb2x8ZW58MHx8fHwxNzYxOTE5ODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "swimming pool"
+    },
+    {
+      "id": "gallery-12",
+      "imageUrl": "https://images.unsplash.com/photo-1608723724315-5e421874d7e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuaWdodCUyMHZpZXd8ZW58MHx8fHwxNzYyMDE2MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "night view"
     }
   ]
 }
