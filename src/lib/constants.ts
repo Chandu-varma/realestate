@@ -65,7 +65,7 @@ export const PROJECTS: Project[] = [
     }
   },
   {
-    slug "riverside-layouts",
+    slug: "riverside-layouts",
     name: "Riverside Layouts",
     location: "Rajahmundry",
     approval: "Planning Stage",
