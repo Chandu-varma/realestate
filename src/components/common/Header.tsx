@@ -7,7 +7,7 @@ import { Landmark, Menu, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -49,19 +49,20 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="w-full max-w-sm bg-background">
+              <SheetHeader className="flex-row items-center justify-between border-b pb-6">
+                 <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
+                  <Landmark className="h-7 w-7 text-primary" />
+                  <span className="text-xl font-bold">SkyView Estates</span>
+                </Link>
+                <SheetTitle className="sr-only">Menu</SheetTitle>
+                <SheetTrigger asChild>
+                   <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
+                      <X className="h-6 w-6" />
+                      <span className="sr-only">Close Menu</span>
+                  </Button>
+                </SheetTrigger>
+              </SheetHeader>
               <div className="flex h-full flex-col">
-                <div className="flex items-center justify-between border-b pb-6">
-                   <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-                    <Landmark className="h-7 w-7 text-primary" />
-                    <span className="text-xl font-bold">SkyView Estates</span>
-                  </Link>
-                  <SheetTrigger asChild>
-                     <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
-                        <X className="h-6 w-6" />
-                        <span className="sr-only">Close Menu</span>
-                    </Button>
-                  </SheetTrigger>
-                </div>
                 <nav className="mt-8 flex flex-col gap-6">
                   {NAV_LINKS.map((link) => (
                     <Link
