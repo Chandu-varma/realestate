@@ -1,20 +1,19 @@
 import Link from "next/link";
 import Image from "next/image";
-import { DOCTORS, REVIEWS, SERVICES } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
 import ServiceCard from "@/components/cards/ServiceCard";
-import DoctorProfileCard from "@/components/cards/DoctorProfileCard";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { Card, CardContent } from "@/components/ui/card";
+import { PROJECTS, PLOT_TYPES } from "@/lib/constants";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import ProjectCard from "@/components/cards/ProjectCard";
+import { Badge } from "@/components/ui/badge";
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-1');
+  const heroImage = PlaceHolderImages.find((p) => p.id === "hero-banner");
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative w-full h-[60vh] md:h-[80vh] bg-primary/20">
+      <section className="relative w-full h-[70vh] bg-gray-800">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
@@ -25,102 +24,91 @@ export default function Home() {
             data-ai-hint={heroImage.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white p-4">
-          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight">
-            Compassionate Care for Your Journey
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
+            Find Your Dream Plot or Villa
           </h1>
           <p className="mt-4 max-w-2xl text-lg md:text-xl">
-            Expert fetal medicine and ultrasound services to support you and your baby's health at every step.
+            Discover CRDA-approved layouts and premium villas in prime locations.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-              <Link href="/services">Explore Services</Link>
+            <Button asChild size="lg">
+              <Link href="/projects">Current Projects</Link>
+            </Button>
+            <Button asChild size="lg" variant="secondary">
+              <Link href="/upcoming-projects">Upcoming Projects</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-              <Link href="/risk-calculator">Aneuploidy Risk Tool</Link>
+              <Link href="/contact">Contact</Link>
             </Button>
           </div>
         </div>
       </section>
 
-      {/* Services Section */}
+      {/* Current Projects Section */}
       <section className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Specialized Services</h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Current Projects</h2>
             <p className="mt-2 text-lg text-muted-foreground max-w-3xl mx-auto">
-              We offer a comprehensive range of advanced diagnostic and counseling services tailored to your needs.
+              Explore our portfolio of ready-to-own plots and properties.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {SERVICES.slice(0, 6).map((service) => (
-              <ServiceCard key={service.slug} service={service} />
+            {PROJECTS.filter(p => p.status === 'current').slice(0,3).map((project) => (
+              <ProjectCard key={project.slug} project={project} />
             ))}
           </div>
           <div className="text-center mt-12">
             <Button asChild size="lg">
-              <Link href="/services">View All Services</Link>
+              <Link href="/projects">View All Projects</Link>
             </Button>
           </div>
         </div>
       </section>
 
-      {/* Doctors Section */}
-      <section className="py-16 lg:py-24 bg-card">
+      {/* Types of Plots Section */}
+      <section className="py-16 lg:py-24 bg-secondary">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Meet Our Experts</h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Types of Properties</h2>
             <p className="mt-2 text-lg text-muted-foreground max-w-3xl mx-auto">
-              Our team of dedicated and experienced specialists are here to provide the best care.
+              We offer a diverse range of properties to suit your investment and lifestyle needs.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            {DOCTORS.slice(0, 2).map((doctor) => (
-              <DoctorProfileCard key={doctor.name} doctor={doctor} />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {PLOT_TYPES.map((plotType) => (
+              <ServiceCard key={plotType.slug} service={plotType} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Upcoming Projects Section */}
+       <section className="py-16 lg:py-24 bg-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold">Upcoming Projects</h2>
+            <p className="mt-2 text-lg text-muted-foreground max-w-3xl mx-auto">
+              Get a sneak peek into the future of luxury living.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {PROJECTS.filter(p => p.status === 'upcoming').map((project) => (
+                <div key={project.slug} className="relative group">
+                    <ProjectCard project={project} />
+                    <Badge className="absolute top-4 right-4 bg-primary text-primary-foreground">Coming Soon</Badge>
+                </div>
             ))}
           </div>
            <div className="text-center mt-12">
             <Button asChild size="lg" variant="secondary">
-              <Link href="/doctors">Meet The Team</Link>
+              <Link href="/upcoming-projects">Explore All Upcoming</Link>
             </Button>
           </div>
         </div>
       </section>
-
-      {/* Testimonials Section */}
-      <section className="py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">What Our Patients Say</h2>
-            <p className="mt-2 text-lg text-muted-foreground max-w-3xl mx-auto">
-              Stories of trust, care, and reassurance from the families we've served.
-            </p>
-          </div>
-          <Carousel
-            opts={{ align: "start", loop: true }}
-            className="w-full max-w-4xl mx-auto"
-          >
-            <CarouselContent>
-              {REVIEWS.map((review, index) => (
-                <CarouselItem key={index} className="md:basis-1/2">
-                  <div className="p-1">
-                    <Card>
-                      <CardContent className="flex flex-col items-center text-center justify-center p-6 aspect-auto h-full">
-                        <p className="text-muted-foreground italic">"{review.quote}"</p>
-                        <p className="mt-4 font-bold text-foreground">{review.name}</p>
-                      </CardContent>
-                    </Card>
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
-          </Carousel>
-        </div>
-      </section>
-
     </div>
   );
 }

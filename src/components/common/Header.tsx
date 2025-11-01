@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Baby, Menu, X } from "lucide-react";
+import { Building, Menu, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -14,12 +14,12 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-card/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-          <Baby className="h-8 w-8 text-primary" />
-          <span className="font-headline text-xl font-bold text-foreground">
-            FetalMed Solutions
+          <Building className="h-7 w-7 text-primary" />
+          <span className="text-xl font-bold text-foreground">
+            GreenScape Realty
           </span>
         </Link>
 
@@ -48,15 +48,15 @@ export default function Header() {
                 <span className="sr-only">Open Menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="left" className="w-full max-w-xs bg-card">
+            <SheetContent side="left" className="w-full max-w-xs bg-background">
               <div className="flex h-full flex-col">
                 <div className="flex items-center justify-between border-b pb-4">
                    <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-                    <Baby className="h-6 w-6 text-primary" />
-                    <span className="font-headline text-lg font-bold">FetalMed</span>
+                    <Building className="h-6 w-6 text-primary" />
+                    <span className="text-lg font-bold">GreenScape</span>
                   </Link>
                   <SheetTrigger asChild>
-                     <Button variant="ghost" size="icon">
+                     <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
                         <X className="h-6 w-6" />
                         <span className="sr-only">Close Menu</span>
                     </Button>

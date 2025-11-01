@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import { Toaster } from "@/components/ui/toaster";
 import Header from "@/components/common/Header";
 import Footer from "@/components/common/Footer";
+import WhatsAppButton from "@/components/common/WhatsAppButton";
 import "./globals.css";
 
+const inter = Inter({ subsets: ["latin"] });
+
 export const metadata: Metadata = {
-  title: "FetalMed Solutions",
-  description: "Advanced Fetal Medicine and Ultrasound Scan Services",
+  title: "GreenScape Realty",
+  description: "Find your dream plot, villa, or apartment.",
   icons: {
     icon: "/favicon.ico",
   },
@@ -19,20 +23,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="font-body antialiased">
+      <body className={inter.className}>
         <div className="flex min-h-screen flex-col">
           <Header />
           <main className="flex-grow">{children}</main>
           <Footer />
         </div>
+        <WhatsAppButton phoneNumber="+1234567890" message="Hello, I’m interested in your plots." />
         <Toaster />
       </body>
     </html>

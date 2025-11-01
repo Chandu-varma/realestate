@@ -1,100 +1,148 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-1",
-      "description": "A comforting image of a pregnant woman's belly.",
-      "imageUrl": "https://picsum.photos/seed/hero1/1920/1080",
-      "imageHint": "pregnant belly"
+      "id": "hero-banner",
+      "description": "A beautiful modern house exterior.",
+      "imageUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3VzZXxlbnwwfHx8fDE3NjE5NDU1ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern house"
     },
     {
-      "id": "about-hospital",
-      "description": "A modern and clean hospital interior.",
-      "imageUrl": "https://picsum.photos/seed/abouthospital/1200/800",
-      "imageHint": "hospital interior"
+      "id": "project-skyview-banner",
+      "description": "Banner image for SkyView Township.",
+      "imageUrl": "https://images.unsplash.com/photo-1760178531157-ba3505e2a756?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXNpZGVudGlhbCUyMGNvbW11bml0eXxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "residential community"
     },
     {
-      "id": "doctor-1",
-      "description": "Portrait of Dr. Evelyn Reed.",
-      "imageUrl": "https://picsum.photos/seed/doc1/400/400",
-      "imageHint": "doctor portrait"
+      "id": "project-skyview-1",
+      "description": "Image of SkyView Township.",
+      "imageUrl": "https://images.unsplash.com/photo-1565402170291-8491f14678db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdWJ1cmJhbiUyMG5laWdoYm9yaG9vZHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban neighborhood"
     },
     {
-      "id": "doctor-2",
-      "description": "Portrait of Dr. Benjamin Carter.",
-      "imageUrl": "https://picsum.photos/seed/doc2/400/400",
-      "imageHint": "doctor portrait"
+      "id": "project-skyview-2",
+      "description": "Another image of SkyView Township.",
+      "imageUrl": "https://images.unsplash.com/photo-1587392568439-5d647cbaf6ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBob21lc3xlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern homes"
     },
     {
-      "id": "doctor-3",
-      "description": "Portrait of Dr. Olivia Chen.",
-      "imageUrl": "https://picsum.photos/seed/doc3/400/400",
-      "imageHint": "doctor portrait"
+      "id": "project-skyview-3",
+      "description": "Lush greenery in SkyView Township.",
+      "imageUrl": "https://images.unsplash.com/photo-1610817782939-53c9e76f98db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmVlbiUyMG5laWdoYm9yaG9vZHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green neighborhood"
     },
     {
-      "id": "service-pelvic-scan",
-      "description": "Illustration of a pelvic scan.",
-      "imageUrl": "https://picsum.photos/seed/pelvic/600/400",
-      "imageHint": "ultrasound scan"
+      "id": "project-greenvalley-banner",
+      "description": "Banner image for Green Valley Plots.",
+      "imageUrl": "https://images.unsplash.com/photo-1617634667039-8e4cb277ab46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmVlbiUyMHZhbGxleXxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green valley"
     },
     {
-      "id": "service-follicular-study",
-      "description": "Illustration of a follicular study.",
-      "imageUrl": "https://picsum.photos/seed/follicular/600/400",
-      "imageHint": "ovary follicles"
+      "id": "project-greenvalley-1",
+      "description": "Image of Green Valley Plots.",
+      "imageUrl": "https://images.unsplash.com/photo-1461175827210-5ceac3e39dd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYW5kJTIwcGxvdHxlbnwwfHx8fDE3NjE5MDkxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "land plot"
     },
     {
-      "id": "service-viability-scan",
-      "description": "Illustration of an early pregnancy scan.",
-      "imageUrl": "https://picsum.photos/seed/viability/600/400",
-      "imageHint": "early pregnancy"
+      "id": "project-greenvalley-2",
+      "description": "Scenic view from Green Valley Plots.",
+      "imageUrl": "https://images.unsplash.com/photo-1589807867840-aca1258de008?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2VuaWMlMjB2aWV3fGVufDB8fHx8MTc2MjAwOTM5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scenic view"
     },
     {
-      "id": "service-nt-scan",
-      "description": "Illustration of an NT scan.",
-      "imageUrl": "https://picsum.photos/seed/ntscan/600/400",
-      "imageHint": "fetus ultrasound"
+      "id": "project-lakefront-banner",
+      "description": "Banner for Lakefront Villas.",
+      "imageUrl": "https://images.unsplash.com/photo-1728486887514-9e2f693902d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWtlZnJvbnQlMjB2aWxsYXxlbnwwfHx8fDE3NjIwMDkzOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lakefront villa"
     },
     {
-      "id": "service-tiffa-scan",
-      "description": "Detailed fetal anomaly scan.",
-      "imageUrl": "https://picsum.photos/seed/tiffa/600/400",
-      "imageHint": "fetus anatomy"
+      "id": "project-lakefront-1",
+      "description": "A villa by the lake.",
+      "imageUrl": "https://images.unsplash.com/photo-1556630279-0ecfac70eaf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3NjE5NjM1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villa"
     },
     {
-      "id": "service-fetal-echocardiography",
-      "description": "Illustration of a fetal heart scan.",
-      "imageUrl": "https://picsum.photos/seed/fetaleco/600/400",
-      "imageHint": "fetal heart"
+      "id": "project-lakefront-2",
+      "description": "View from a Lakefront Villa.",
+      "imageUrl": "https://images.unsplash.com/photo-1604014345827-9ca886068608?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsYWtlJTIwdmlld3xlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lake view"
     },
     {
-      "id": "service-growth-scan",
-      "description": "Illustration of fetal growth measurement.",
-      "imageUrl": "https://picsum.photos/seed/growth/600/400",
-      "imageHint": "fetus measurement"
+      "id": "project-riverside-banner",
+      "description": "Banner for Riverside Layouts.",
+      "imageUrl": "https://images.unsplash.com/photo-1745074686253-5a96bdc1e2ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyaXZlciUyMHNpZGV8ZW58MHx8fHwxNzYyMDA5MzkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "river side"
     },
     {
-      "id": "service-fetal-dopplers",
-      "description": "Illustration of blood flow in fetal dopplers.",
-      "imageUrl": "https://picsum.photos/seed/dopplers/600/400",
-      "imageHint": "blood flow"
+      "id": "project-riverside-1",
+      "description": "A plot in Riverside Layouts.",
+      "imageUrl": "https://images.unsplash.com/photo-1694239887201-6a8c2aa90674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyaXZlciUyMHBsb3R8ZW58MHx8fHwxNzYyMDA5MzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "river plot"
     },
     {
-      "id": "service-genetic-counseling",
-      "description": "A counselor speaking with a couple.",
-      "imageUrl": "https://picsum.photos/seed/genetic/600/400",
-      "imageHint": "family counseling"
+      "id": "type-open-plots",
+      "description": "Image for open plots.",
+      "imageUrl": "https://images.unsplash.com/photo-1599809563132-4b678fb6f611?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMGxhbmR8ZW58MHx8fHwxNzYxOTM0NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "empty land"
     },
     {
-      "id": "service-screening-tests",
-      "description": "Laboratory equipment for screening tests.",
-      "imageUrl": "https://picsum.photos/seed/screening/600/400",
-      "imageHint": "lab test"
+      "id": "type-layouts",
+      "description": "Image for layouts.",
+      "imageUrl": "https://images.unsplash.com/photo-1758448511322-8bfc73daf606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXNpZGVudGlhbCUyMGxheW91dHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "residential layout"
     },
     {
-      "id": "service-invasive-testing",
-      "description": "Medical professional performing a procedure.",
-      "imageUrl": "https://picsum.photos/seed/invasive/600/400",
-      "imageHint": "medical procedure"
+      "id": "type-apartments",
+      "description": "Image for apartments.",
+      "imageUrl": "https://images.unsplash.com/photo-1565953522043-baea26b83b7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXBhcnRtZW50JTIwYnVpbGRpbmd8ZW58MHx8fHwxNzYxOTc3OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment building"
+    },
+    {
+      "id": "map-project1-sitemap",
+      "description": "Sitemap for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1586449480584-34302e933441?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaXRlJTIwbWFwfGVufDB8fHx8MTc2MjAwOTM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "site map"
+    },
+    {
+      "id": "map-project1-location",
+      "description": "Location map for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1619468129361-605ebea04b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "location map"
+    },
+    {
+      "id": "map-project2-sitemap",
+      "description": "Sitemap for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1759234916949-162e88b577ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaXRlJTIwbWFwfGVufDB8fHx8MTc2MjAwOTM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "site map"
+    },
+    {
+      "id": "map-project2-location",
+      "description": "Location map for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1736117703382-8ed6a338c3b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "location map"
+    },
+    {
+      "id": "map-project3-sitemap",
+      "description": "Sitemap for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1586449480523-8db040d36c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaXRlJTIwbWFwfGVufDB8fHx8MTc2MjAwOTM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "site map"
+    },
+    {
+      "id": "map-project3-location",
+      "description": "Location map for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1604357209793-fca5dca89f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "location map"
+    },
+    {
+      "id": "map-project4-sitemap",
+      "description": "Sitemap for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1603463251925-6ca87bc2f540?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2l0ZSUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "site map"
+    },
+    {
+      "id": "map-project4-location",
+      "description": "Location map for a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1736117703382-8ed6a338c3b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjIwMDkzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "location map"
     }
   ]
 }

@@ -5,27 +5,30 @@ export type NavLink = {
   label: string;
 };
 
-export type Service = {
+export type Project = {
+  slug: string;
+  name: string;
+  location: string;
+  approval: string;
+  banner: string;
+  siteMap: string;
+  locationMap: string;
+  album: string[];
+  brochureUrl: string;
+  status: "current" | "upcoming";
+  description: string;
+  details: {
+    totalArea: string;
+    plotSizes: string;
+    amenities: string[];
+  }
+};
+
+export type PlotType = {
   slug: string;
   title: string;
   description: string;
-  longDescription: string;
-  benefits: string[];
   icon: LucideIcon;
   image: string;
   imageHint: string;
-};
-
-export type Doctor = {
-  name: string;
-  specialty: string;
-  bio: string;
-  image: string;
-  imageHint: string;
-};
-
-export type Review = {
-  name: string;
-  quote: string;
-  rating: number;
-};
+}
